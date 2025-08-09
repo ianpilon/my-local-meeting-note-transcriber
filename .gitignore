@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode (if generated)
+DerivedData/
+*.xcworkspace
+*.xcodeproj/
+xcuserdata/
+
+# App bundle (built artifact)
+MeetingTranscriber.app/
+
+# Logs
+*.log
+
+
